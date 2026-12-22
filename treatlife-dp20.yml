@@ -57,4 +57,3 @@ light:
     min_value: 10
     max_value: 1000
     restore_state: all
-    restore_mode: RESTORE_DEFAULT_OFF
